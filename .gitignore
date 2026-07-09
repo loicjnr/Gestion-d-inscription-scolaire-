@@ -1,0 +1,39 @@
+# ======================
+# Fichiers à ignorer
+# ======================
+
+# Fichiers sensibles / lourds
+*.pdf
+*.docx
+*.zip
+*.rar
+
+# Images 
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.svg
+*.webp
+
+# Dossiers à ignorer
+uploads/
+/uploads/
+/documents/
+images/
+assets/uploads/
+media/
+backup/
+vendor/
+node_modules/
+
+# Fichiers de configuration sensibles
+.env
+config.php
+*.log
+.DS_Store
+Thumbs.db
+
+# Dossiers temporaires
+tmp/
+cache/
